@@ -1,28 +1,28 @@
 {
   "formatVersion": 2,
-  "generatedAt": "2026-11-25T19:16:23Z",
+  "generatedAt": "2026-12-01T22:46:15Z",
   "flavors": [
     {
       "flavor": "live",
       "branch": "live",
-      "commit": "ab5cb850a3f65e742959e379c4689353a2f4549f",
-      "version": "12.1.5.70961",
-      "interfaceVersion": 120105,
-      "generatedAt": "2026-11-18T23:46:07Z",
+      "commit": "978ef21c3a9f4427064bea2bc5175aba034518b6",
+      "version": "12.1.7.71238",
+      "interfaceVersion": 120107,
+      "generatedAt": "2026-12-01T22:46:15Z",
       "counts": {
-        "systems": 622,
-        "functions": 6440,
-        "events": 1784,
-        "tables": 1697
+        "systems": 649,
+        "functions": 6680,
+        "events": 1821,
+        "tables": 1779
       }
     },
     {
       "flavor": "ptr",
       "branch": "ptr",
-      "commit": "fbb18ce126862cedee284308dec404ff93fa27b1",
-      "version": "12.1.7.71087",
+      "commit": "81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8",
+      "version": "12.1.7.71238",
       "interfaceVersion": 120107,
-      "generatedAt": "2026-11-20T23:31:00Z",
+      "generatedAt": "2026-12-01T22:01:12Z",
       "counts": {
         "systems": 649,
         "functions": 6680,
