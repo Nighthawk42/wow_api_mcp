@@ -1,14 +1,14 @@
 {
   "formatVersion": 2,
-  "generatedAt": "2026-12-01T22:46:15Z",
+  "generatedAt": "2026-12-02T23:16:13Z",
   "flavors": [
     {
       "flavor": "live",
       "branch": "live",
-      "commit": "978ef21c3a9f4427064bea2bc5175aba034518b6",
-      "version": "12.1.7.71238",
+      "commit": "7e9910727304619bf239e9ef67f8099200880a78",
+      "version": "12.1.7.71263",
       "interfaceVersion": 120107,
-      "generatedAt": "2026-12-01T22:46:15Z",
+      "generatedAt": "2026-12-02T23:16:13Z",
       "counts": {
         "systems": 649,
         "functions": 6680,
