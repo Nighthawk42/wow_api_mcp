@@ -1,16 +1,16 @@
 {
   "formatVersion": 2,
-  "generatedAt": "2026-12-03T18:16:40Z",
+  "generatedAt": "2026-12-05T02:46:17Z",
   "flavors": [
     {
       "flavor": "live",
       "branch": "live",
-      "commit": "7e9910727304619bf239e9ef67f8099200880a78",
-      "version": "12.1.7.71263",
+      "commit": "440c243e015489ff216f2f57a92530ee10643c2d",
+      "version": "12.1.7.71319",
       "interfaceVersion": 120107,
-      "generatedAt": "2026-12-02T23:16:13Z",
+      "generatedAt": "2026-12-05T02:46:17Z",
       "counts": {
-        "systems": 649,
+        "systems": 650,
         "functions": 6680,
         "events": 1821,
         "tables": 1779
@@ -61,10 +61,10 @@
     {
       "flavor": "classic",
       "branch": "classic",
-      "commit": "b440d809126599ab29ce7a85cb4be18266d48883",
-      "version": "5.5.4.71089",
+      "commit": "ed79d945e8ae1d939ff3823170436f665a317092",
+      "version": "5.5.4.71317",
       "interfaceVersion": 50504,
-      "generatedAt": "2026-11-24T01:15:55Z",
+      "generatedAt": "2026-12-05T02:01:11Z",
       "counts": {
         "systems": 533,
         "functions": 4591,
@@ -103,10 +103,10 @@
     {
       "flavor": "classic_era",
       "branch": "classic_era",
-      "commit": "4192ac60067fc55566182291bc67c85dd9b6794d",
-      "version": "1.15.9.70576",
+      "commit": "7ad9be457306c17e91c6a4dac64a4c118342c41d",
+      "version": "1.15.9.71313",
       "interfaceVersion": 11509,
-      "generatedAt": "2026-10-26T23:16:08Z",
+      "generatedAt": "2026-12-05T01:31:09Z",
       "counts": {
         "systems": 534,
         "functions": 4590,
@@ -131,10 +131,10 @@
     {
       "flavor": "classic_anniversary",
       "branch": "classic_anniversary",
-      "commit": "68e0a2ec559d9761dfc4e7f864c3944f9d758a49",
-      "version": "2.5.6.70577",
+      "commit": "2e34082919ba93651ecc0ff0e485c4b51b924307",
+      "version": "2.5.6.71321",
       "interfaceVersion": 20506,
-      "generatedAt": "2026-10-26T23:16:20Z",
+      "generatedAt": "2026-12-05T02:31:01Z",
       "counts": {
         "systems": 534,
         "functions": 4590,
@@ -145,10 +145,10 @@
     {
       "flavor": "classic_titan",
       "branch": "classic_titan",
-      "commit": "7014c309a25338905c41dc3799a93f9719ebb533",
-      "version": "3.80.2.70522",
+      "commit": "921149ecd55f8bf93e090e93d548772b0ba1783f",
+      "version": "3.80.2.71312",
       "interfaceVersion": 38002,
-      "generatedAt": "2026-10-21T01:31:11Z",
+      "generatedAt": "2026-12-05T01:31:19Z",
       "counts": {
         "systems": 534,
         "functions": 4598,
@@ -159,12 +159,12 @@
     {
       "flavor": "forever",
       "branch": "forever",
-      "commit": "d9c22e32cb240afb82bb2ecefbb78ef935333f59",
-      "version": "1.60.1.71139",
+      "commit": "e52e9b10ac9a55e7e3a7956f407da0872bf8a922",
+      "version": "1.60.1.71309",
       "interfaceVersion": 16001,
-      "generatedAt": "2026-11-25T19:16:23Z",
+      "generatedAt": "2026-12-05T01:01:18Z",
       "counts": {
-        "systems": 642,
+        "systems": 643,
         "functions": 6624,
         "events": 1816,
         "tables": 1759
