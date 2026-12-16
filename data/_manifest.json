@@ -1,6 +1,6 @@
 {
   "formatVersion": 2,
-  "generatedAt": "2026-12-14T23:46:04Z",
+  "generatedAt": "2026-12-15T23:23:27Z",
   "flavors": [
     {
       "flavor": "live",
@@ -33,15 +33,15 @@
     {
       "flavor": "ptr2",
       "branch": "ptr2",
-      "commit": "d5933a2b90802685e49fa74054132dffa60c145b",
-      "version": "12.2.0.71371",
+      "commit": "f12160a6075f3cb1620c0b7ec8fc22aa547398fa",
+      "version": "12.2.0.71509",
       "interfaceVersion": 120200,
-      "generatedAt": "2026-12-10T03:01:03Z",
+      "generatedAt": "2026-12-15T23:23:27Z",
       "counts": {
         "systems": 656,
-        "functions": 6768,
-        "events": 1844,
-        "tables": 1806
+        "functions": 6775,
+        "events": 1852,
+        "tables": 1807
       }
     },
     {
