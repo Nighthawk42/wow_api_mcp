@@ -1,14 +1,14 @@
 {
   "formatVersion": 2,
-  "generatedAt": "2026-12-18T01:01:32Z",
+  "generatedAt": "2026-12-19T00:50:24Z",
   "flavors": [
     {
       "flavor": "live",
       "branch": "live",
-      "commit": "f5e304d258bb6a007385cfef58bee922beb4cd3c",
-      "version": "12.1.7.71535",
+      "commit": "1b7e7107d1f403ecbffa334516e711861f8eb15e",
+      "version": "12.1.7.71586",
       "interfaceVersion": 120107,
-      "generatedAt": "2026-12-18T01:01:11Z",
+      "generatedAt": "2026-12-18T23:01:28Z",
       "counts": {
         "systems": 650,
         "functions": 6681,
@@ -33,10 +33,10 @@
     {
       "flavor": "ptr2",
       "branch": "ptr2",
-      "commit": "f3b5d359274dafb9bb79561e03d8462ab48e3b5c",
-      "version": "12.2.0.71543",
+      "commit": "c774b44701c99db5401b52be1eddc52ebbfe1e0b",
+      "version": "12.2.0.71569",
       "interfaceVersion": 120200,
-      "generatedAt": "2026-12-17T20:46:26Z",
+      "generatedAt": "2026-12-18T18:16:31Z",
       "counts": {
         "systems": 656,
         "functions": 6775,
@@ -173,15 +173,15 @@
     {
       "flavor": "forever_ptr",
       "branch": "forever_ptr",
-      "commit": "2883784ea521077a6ec102d798314653dfc5854e",
-      "version": "1.60.1.71091",
-      "interfaceVersion": 16001,
-      "generatedAt": "2026-12-03T18:14:30Z",
+      "commit": "3b81db7609867165b32032d9bc852a4ef6add27d",
+      "version": "1.60.2.71567",
+      "interfaceVersion": 16002,
+      "generatedAt": "2026-12-19T00:50:24Z",
       "counts": {
-        "systems": 642,
-        "functions": 6624,
+        "systems": 645,
+        "functions": 6641,
         "events": 1816,
-        "tables": 1759
+        "tables": 1765
       }
     }
   ]
