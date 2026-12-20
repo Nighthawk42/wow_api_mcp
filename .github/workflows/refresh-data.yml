@@ -59,7 +59,9 @@ jobs:
       - name: Build and test against the new data
         run: |
           npm run build
+          npm run typecheck
           npm test
+          npm run verify-data
 
       - name: Commit and push
         id: commit

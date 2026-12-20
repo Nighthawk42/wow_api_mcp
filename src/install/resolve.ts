@@ -4,8 +4,8 @@
  *
  * Build number is the strong signal and product code only a hint, because the
  * two do not line up one-to-one: the Anniversary PTR ships under the
- * `wow_classic_era_ptr` product, and the 1.60 "Forever" client currently ships
- * in the `wow_classic_beta` slot. Matching on the build first gets both right.
+ * `wow_classic_era_ptr` product, and WoW Forever test builds ship in
+ * the `wow_classic_beta` slot. Matching on the build first gets both right.
  */
 import { flavorSpec } from "../flavors.js";
 import { manifest } from "../data/manifest.js";

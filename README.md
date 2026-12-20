@@ -20,8 +20,9 @@ Flavor IDs are exactly the upstream branch names.
 | `classic_era` | Classic Era (vanilla) | release |
 | `classic_era_ptr` | Classic Era / Anniversary PTR | ptr |
 | `classic_anniversary` | Classic Anniversary | release |
-| `classic_titan` | Classic Titan | beta |
-| `forever` | WoW Forever (1.60) | beta |
+| `classic_titan` | Classic Titan (China only) | release |
+| `forever` | WoW Forever (1.60) | release |
+| `forever_ptr` | WoW Forever PTR | ptr |
 
 The list is not hardcoded: the server offers whatever `data/` contains, and the ingest job discovers upstream branches with `git ls-remote`, so a new Blizzard track becomes available without a code change. Run `list_flavors` for the builds currently shipped.
 
@@ -42,7 +43,7 @@ check_addon_compatibility     → reads an addon's .toc files and reports the fl
 3. the client executable (`Wow.exe`, `WowClassic.exe`, `WowT.exe`, `WowB.exe`, …) — its PE version resource, which is how `_ptr_` and `_xptr_` get identified even though `.build.info` omits them
 4. a bundled addon's `## Interface` number
 
-The build number then picks the track, with the product code as a tiebreaker — deliberately in that order, because the two do not line up one-to-one (the Anniversary PTR ships under the `wow_classic_era_ptr` product, and the 1.60 "Forever" client currently occupies the `wow_classic_beta` slot).
+The build number then picks the track, with the product code as a tiebreaker — deliberately in that order, because the two do not line up one-to-one (the Anniversary PTR ships under the `wow_classic_era_ptr` product, and WoW Forever test builds occupy the `wow_classic_beta` slot).
 
 Set `WOW_INSTALL_PATH` in the server environment to point at your install; the default flavor for every tool then follows it, preferring a release client over a test realm and retail over Classic when several are installed. `WOW_API_MCP_FLAVOR` pins the default outright, and `WOW_API_MCP_FLAVOR=auto` derives it by probing the usual install locations. Without either variable the default is `live` and startup touches no filesystem beyond `data/`.
 

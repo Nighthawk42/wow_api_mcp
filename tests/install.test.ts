@@ -4,6 +4,7 @@ import os from "node:os";
 import path from "node:path";
 import { readBuildInfo, readFlavorInfo } from "../src/install/build-info.js";
 import { decodeExeVersion, findInstallRoot, inspectInstall } from "../src/install/detect.js";
+import { flavorSpec } from "../src/flavors.js";
 import { manifest } from "../src/data/manifest.js";
 import { resolveFlavor } from "../src/install/resolve.js";
 import { parseToc, readAddonTocs } from "../src/install/toc.js";
@@ -101,10 +102,23 @@ describe("flavor resolution", () => {
   });
 
   it("lets the build override a misleading product code", () => {
-    // The 1.60 "Forever" client ships under the wow_classic_beta product, but
-    // its build belongs to the `forever` track, not `classic_beta` (5.5.0).
+    // Forever's 1.60.1 beta shipped under wow_classic_beta, which is now the
+    // `forever_ptr` product; the build still belongs to `forever`.
     const result = resolveFlavor({ product: "wow_classic_beta", version: "1.60.1.69893" });
     expect(result.best?.flavor).toBe("forever");
+  });
+
+  it("maps current product codes without a build", () => {
+    expect(resolveFlavor({ product: "wowf" }).best?.flavor).toBe("forever");
+    expect(resolveFlavor({ product: "wow_classic_beta" }).best?.flavor).toBe("forever_ptr");
+    expect(resolveFlavor({ product: "wow_anniversary" }).best?.flavor).toBe("classic_anniversary");
+    expect(resolveFlavor({ product: "wow_classic_era" }).best?.flavor).toBe("classic_era");
+  });
+
+  it("does not treat an uncurated test branch as a release client", () => {
+    expect(flavorSpec("classic_titan_ptr").channel).toBe("ptr");
+    expect(flavorSpec("forever_beta").channel).toBe("beta");
+    expect(flavorSpec("something_new").channel).toBe("release");
   });
 
   it("maps the Anniversary PTR product onto the matching build", () => {
